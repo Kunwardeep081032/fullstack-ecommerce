@@ -1,0 +1,6 @@
+#FileLock
+#Wed Feb 04 22:51:10 IST 2026
+hostName=sukhoi
+id=19c29ac0ad8ad17d47e09b30803ae591c64b33cb375
+method=file
+server=192.168.1.20\:55286
